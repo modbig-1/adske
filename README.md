@@ -27,7 +27,7 @@ This is a front-end prototype — there's no backend yet. Ad data currently live
 No install or build step required.
 
 ```bash
-git clone https://github.com/<your-username>/adske.git
+git clone https://github.com/modbig-1/adske.git
 cd adske
 ```
 
